@@ -1,0 +1,4 @@
+audio/
+**/traces/
+results/
+__pycache__/
