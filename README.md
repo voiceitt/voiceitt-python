@@ -5,10 +5,12 @@ speech-to-text built for people with atypical speech (dysarthria, ALS, cerebral 
 Parkinson's, stroke, and more).
 
 This package implements the streaming protocol (Socket.IO), authentication, and connection
-lifecycle. The [Pipecat](../pipecat-voiceitt) and [LiveKit Agents](../livekit-plugins-voiceitt)
+lifecycle. The [Pipecat](https://github.com/voiceitt/pipecat-voiceitt) and
+[LiveKit Agents](https://github.com/voiceitt/livekit-plugins-voiceitt)
 integrations are built on it. You can also use it directly.
 
-Maintained by Voiceitt.
+Maintained by Voiceitt. Turn-detection guide for atypical speech:
+[docs/turn-detection-guide.md](https://github.com/voiceitt/voiceitt-python/blob/main/docs/turn-detection-guide.md).
 
 ## Install
 
